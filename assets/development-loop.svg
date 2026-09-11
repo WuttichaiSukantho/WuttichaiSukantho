@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-labelledby="title desc">
+  <title id="title">From an idea to dependable software</title>
+  <desc id="desc">An illustrative development loop: design clear interfaces, build small modules, and verify behavior. A blue signal travels through the three stages.</desc>
+  <style>
+    text { font-family: ui-monospace, Consolas, monospace; }
+    .fade text { animation: fade 9s ease-in-out infinite; }
+    .fade text:nth-child(2) { animation-delay: -6s; }
+    .fade text:nth-child(3) { animation-delay: -3s; }
+    @keyframes fade { 0%, 100% { opacity: 0; } 20%, 75% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+      .fade text { animation: none; opacity: 1; }
+    }
+  </style>
+  <rect x="1" y="1" width="898" height="208" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 42H899" stroke="#30363d"/>
+  <g fill="#526477"><circle cx="23" cy="22" r="4"/><circle cx="39" cy="22" r="4"/><circle cx="55" cy="22" r="4"/></g>
+  <text x="78" y="27" font-size="12" fill="#a6b2c0">wuttichai / development loop</text>
+  <text x="875" y="27" text-anchor="end" font-size="10" fill="#8b949e">WORKFLOW SKETCH</text>
+  <path d="M150 113H750" stroke="#284363" stroke-width="2"/>
+  <g class="motion">
+    <circle cx="150" cy="113" r="7" fill="#58a6ff" opacity=".8">
+      <animate attributeName="cx" values="150;450;750;750;150" keyTimes="0;.3;.6;.85;1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.9;.9;0;0" keyTimes="0;.1;.6;.85;1" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g fill="#161b22" stroke="#395777">
+    <rect x="34" y="73" width="232" height="80" rx="12"/>
+    <rect x="334" y="73" width="232" height="80" rx="12"/>
+    <rect x="634" y="73" width="232" height="80" rx="12"/>
+  </g>
+  <g class="fade" text-anchor="middle">
+    <g fill="#79c0ff" font-size="17" font-weight="600"><text x="150" y="104">01 / DESIGN</text><text x="450" y="104">02 / BUILD</text><text x="750" y="104">03 / VERIFY</text></g>
+    <g fill="#a6b2c0" font-size="12"><text x="150" y="132">Clear interfaces</text><text x="450" y="132">Small modules</text><text x="750" y="132">Testable behavior</text></g>
+  </g>
+  <g class="motion" fill="none" stroke="#58a6ff" stroke-width="2">
+    <rect x="34" y="73" width="232" height="80" rx="12" opacity=".15"><animate attributeName="opacity" values=".15;.9;.15;.15" keyTimes="0;.15;.35;1" dur="9s" repeatCount="indefinite"/></rect>
+    <rect x="334" y="73" width="232" height="80" rx="12" opacity=".15"><animate attributeName="opacity" values=".15;.15;.9;.15;.15" keyTimes="0;.2;.45;.65;1" dur="9s" repeatCount="indefinite"/></rect>
+    <rect x="634" y="73" width="232" height="80" rx="12" opacity=".15"><animate attributeName="opacity" values=".15;.15;.9;.15" keyTimes="0;.5;.75;1" dur="9s" repeatCount="indefinite"/></rect>
+  </g>
+  <text x="34" y="187" fill="#8b949e" font-size="12">&gt; build. learn. improve.</text>
+  <rect class="motion" x="216" y="177" width="7" height="12" fill="#79c0ff"><animate attributeName="opacity" values="1;1;.2;.2;1" dur="2.4s" repeatCount="indefinite"/></rect>
+</svg>

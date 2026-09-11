@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-labelledby="title desc">
+  <title id="title">A TypeScript-centered toolkit</title>
+  <desc id="desc">TypeScript, Bun, React, PostgreSQL, Redis, and Docker sit above a gently moving blue signal. This is a decorative illustration, not a proficiency score.</desc>
+  <style>
+    text { font-family: ui-monospace, Consolas, monospace; }
+    .fade text { animation: fade 8s ease-in-out infinite; }
+    .fade text:nth-child(2) { animation-delay: -.6s; }
+    .fade text:nth-child(3) { animation-delay: -1.2s; }
+    .fade text:nth-child(4) { animation-delay: -1.8s; }
+    .fade text:nth-child(5) { animation-delay: -2.4s; }
+    .fade text:nth-child(6) { animation-delay: -3s; }
+    @keyframes fade { 0%, 100% { opacity: 0; } 20%, 75% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+      .fade text { animation: none; opacity: 1; }
+    }
+  </style>
+  <defs><linearGradient id="line"><stop stop-color="#3178c6"/><stop offset=".5" stop-color="#79c0ff"/><stop offset="1" stop-color="#3178c6"/></linearGradient></defs>
+  <rect x="1" y="1" width="898" height="118" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <path d="M28 88H872" stroke="#263d57" stroke-width="2"/>
+  <g fill="#161b22" stroke="#2b415c">
+    <rect x="24" y="22" width="132" height="42" rx="9"/><rect x="168" y="22" width="132" height="42" rx="9"/>
+    <rect x="312" y="22" width="132" height="42" rx="9"/><rect x="456" y="22" width="132" height="42" rx="9"/>
+    <rect x="600" y="22" width="132" height="42" rx="9"/><rect x="744" y="22" width="132" height="42" rx="9"/>
+  </g>
+  <g class="fade" text-anchor="middle" fill="#c9d9eb" font-size="14">
+    <text x="90" y="49">TypeScript</text><text x="234" y="49">Bun</text><text x="378" y="49">React</text>
+    <text x="522" y="49">PostgreSQL</text><text x="666" y="49">Redis</text><text x="810" y="49">Docker</text>
+  </g>
+  <g stroke="#395777"><path d="M90 64V88M234 64V88M378 64V88M522 64V88M666 64V88M810 64V88"/></g>
+  <g fill="#79c0ff"><circle cx="90" cy="88" r="3"/><circle cx="234" cy="88" r="3"/><circle cx="378" cy="88" r="3"/><circle cx="522" cy="88" r="3"/><circle cx="666" cy="88" r="3"/><circle cx="810" cy="88" r="3"/></g>
+  <g class="motion">
+    <path d="M28 88H872" fill="none" stroke="url(#line)" stroke-width="3" stroke-dasharray="60 784"><animate attributeName="stroke-dashoffset" from="60" to="-784" dur="7s" repeatCount="indefinite"/></path>
+    <circle cx="28" cy="88" r="5" fill="#a5d6ff"><animate attributeName="cx" from="28" to="872" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="7s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

@@ -22,7 +22,7 @@ I build backend services, web applications, and communication systems with TypeS
 
 Currently, I work as a **Software Developer at M Biz Consultant Co., Ltd.**, combining web and mobile development with VoIP infrastructure and real-time communication.
 
-[Portfolio](https://wuttichai-web-41c80.firebaseapp.com/) · [LinkedIn](https://www.linkedin.com/in/wuttichai-sukantho-0939b1241/) · [GitHub](https://github.com/WuttichaiSukantho)
+[Portfolio](https://wuttichai-web-41c80.firebaseapp.com/) · [Portfolio source](https://github.com/WuttichaiSukantho/wuttichai.github.io) · [LinkedIn](https://www.linkedin.com/in/wuttichai-sukantho-0939b1241/) · [GitHub](https://github.com/WuttichaiSukantho)
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
@@ -71,18 +71,23 @@ My current direction is to strengthen secure API design, improve performance and
 
 ## Selected work
 
+<img src="./assets/development-loop.svg" alt="Animated development loop: design clear interfaces, build small modules, and verify behavior" width="100%" />
+
 ### [Personal portfolio](https://wuttichai-web-41c80.firebaseapp.com/)
 
-An interactive overview of my work, technical background, and career, built with **React, Vite, TypeScript, and Firebase**.
+An interactive, bilingual overview of my work, technical background, and career, built with **React, TypeScript, Vite, TanStack Start, and MobX**, with the original portfolio hosted on **Firebase** and an additional version on **GitHub Pages**.
 
 - Responsive layouts for desktop and mobile.
 - English and Thai language options, with theme controls.
-- Home, Playground, About, Story, Experience, Education, and Contact sections.
+- Home, Playground, About, Story, Experience, Education, Profile Stats, Tech Stack, and Contact sections.
 - Sticky navigation and layouts adapted for desktop and mobile use.
 - Animated page-load and section transitions, with interactive hover states.
 - Career and education timelines, professional profile links, and structured sharing metadata.
+- Prerendered profile content, canonical URLs, and structured data for search engines.
+- Interactive bunny simulation with items, collisions, and a local leaderboard.
+- Mermaid architecture documentation and [ISC-licensed source code](https://github.com/WuttichaiSukantho/wuttichai.github.io/blob/main/LICENSE).
 
-[Explore the portfolio →](https://wuttichai-web-41c80.firebaseapp.com/)
+[Explore the portfolio →](https://wuttichai-web-41c80.firebaseapp.com/) · [Source code](https://github.com/WuttichaiSukantho/wuttichai.github.io) · [Architecture](https://github.com/WuttichaiSukantho/wuttichai.github.io/blob/main/docs/ARCHITECTURE.md) · [GitHub Pages version](https://wuttichaisukantho.github.io/wuttichai.github.io/)
 
 ### Augmented reality web development
 
@@ -92,15 +97,17 @@ During my internship at **Stream South Technology**, I worked on TypeScript and 
 
 ## Technical toolkit
 
+<img src="./assets/stack-pulse.svg" alt="TypeScript, Bun, React, PostgreSQL, Redis, and Docker connected by a gently moving blue signal" width="100%" />
+
 | Area | Technologies |
 | --- | --- |
 | Languages | TypeScript, JavaScript |
 | Backend | Bun, Node.js, Elysia, Express.js, REST APIs, OpenAPI |
-| Web | React, Vite |
+| Web | React, Vite, TanStack Start, TanStack Router, Tailwind CSS, MobX |
 | Mobile | Flutter, Firebase push notifications |
 | Data | PostgreSQL, MongoDB, Redis, Prisma ORM |
 | Real-time and telephony | WebSocket, SIP, OpenSIPS, Asterisk, FreePBX |
-| Cloud and delivery | Firebase, Docker, GitHub CI/CD |
+| Cloud and delivery | GitHub Pages, Firebase, Docker, GitHub Actions |
 
 ### Engineering map
 
@@ -227,6 +234,8 @@ These statistics reflect activity visible to the card provider. Private work may
 | Find me | Link |
 | --- | --- |
 | Work and background | [Personal portfolio](https://wuttichai-web-41c80.firebaseapp.com/) |
+| Portfolio source | [wuttichai.github.io](https://github.com/WuttichaiSukantho/wuttichai.github.io) |
+| Alternate portfolio | [GitHub Pages version](https://wuttichaisukantho.github.io/wuttichai.github.io/) |
 | Professional network | [LinkedIn](https://www.linkedin.com/in/wuttichai-sukantho-0939b1241/) |
 | Repositories and activity | [GitHub](https://github.com/WuttichaiSukantho) |
 | Career profile | [JobsDB](https://th.jobsdb.com/profiles/%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%8A%E0%B8%B1%E0%B8%A2-%E0%B8%AA%E0%B8%B8%E0%B8%84%E0%B8%B1%E0%B8%99%E0%B9%82%E0%B8%91-2vytXlpx0N) |
